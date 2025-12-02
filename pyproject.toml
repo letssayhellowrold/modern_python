@@ -1,0 +1,22 @@
+[project]
+name = "modern-python"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.3.4",
+    "pandas>=2.3.3",
+    "torch>=2.9.0",
+    "transformers>=4.57.1",
+    ]
+
+[tool.ruff]
+target-version = "py311"
+preview = true # 启用预览版能力
+lint.select = ["E","E501", "F", "W", "C90", "N", "B", "Q000"] # 选择错误代码规则集
+line-length = 88 # 设置行长度限制
+exclude = ["tests/*", "docs/*","build/*",".git/*","dist/*"] # 排除特定目录
+
+[tool.ruff.format]
+quote-style = "double" # 使用双引号作为字符串引号风格
